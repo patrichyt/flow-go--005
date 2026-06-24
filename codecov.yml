@@ -1,0 +1,3 @@
+ignore:
+  - "fvm/environment/mock/**/*"
+  - "fvm/utils/test"
